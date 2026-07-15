@@ -1,0 +1,28 @@
+{{define "page:title"}}用户{{end}}
+
+{{define "page:content"}}
+<label for="user-search">搜索用户</label>
+<input id="user-search" type="search" name="query"
+       value="{{.Query}}"
+       placeholder="输入姓名或邮箱…"
+       hx-get="/users/search"
+       hx-trigger="input changed delay:500ms, keyup[key=='Enter']"
+       hx-target="#search-results"
+       hx-push-url="true">
+<table>
+    <thead><tr><th>姓名</th><th>邮箱</th><th aria-label="Gopher"></th></tr></thead>
+    <tbody id="search-results">{{template "users:rows" .Users}}</tbody>
+</table>
+{{end}}
+
+{{define "users:rows"}}
+    {{range .}}
+    <tr>
+        <td>{{.Name}}</td>
+        <td>{{.Email}}</td>
+        <td>{{if .IsGopher}}{{template "partial:image:gopher" 24}}{{end}}</td>
+    </tr>
+    {{else}}
+    <tr><td colspan="3">没有匹配的用户</td></tr>
+    {{end}}
+{{end}}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-labelledby="title">
+  <title id="title">A friendly Go gopher</title>
+  <rect width="180" height="180" rx="30" fill="#e8f8fb"/>
+  <ellipse cx="90" cy="101" rx="54" ry="61" fill="#74cddd" stroke="#263238" stroke-width="4"/>
+  <circle cx="64" cy="58" r="24" fill="white" stroke="#263238" stroke-width="4"/>
+  <circle cx="116" cy="58" r="24" fill="white" stroke="#263238" stroke-width="4"/>
+  <circle cx="69" cy="62" r="7"/><circle cx="111" cy="62" r="7"/>
+  <ellipse cx="90" cy="86" rx="15" ry="11" fill="#263238"/>
+  <path d="M69 108q21 18 42 0" fill="none" stroke="#263238" stroke-width="4" stroke-linecap="round"/>
+  <rect x="77" y="108" width="12" height="16" rx="2" fill="white" stroke="#263238" stroke-width="3"/>
+  <rect x="91" y="108" width="12" height="16" rx="2" fill="white" stroke="#263238" stroke-width="3"/>
+</svg>

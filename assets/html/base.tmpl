@@ -1,0 +1,36 @@
+{{define "base"}}
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>{{template "page:title" .}}</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta
+            name="htmx-config"
+            content='{
+                "disableInheritance": true,
+                "includeIndicatorStyles": false,
+                "historyCacheSize": 0,
+                "historyRestoreAsHxRequest": false,
+                "responseHandling": [
+                    {"code":"204", "swap": false},
+                    {"code":"422", "swap": true},
+                    {"code":"[45]..", "swap": true, "target": "body"},
+                    {"code":"...", "swap": true}
+                ],
+                "timeout": 5000
+            }'
+        >
+        <link rel="stylesheet" href="/static/css/bamboo.min.css">
+        <link rel="stylesheet" href="/static/css/app.css">
+        <script defer src="/static/js/htmx.min.js"></script>
+    </head>
+    <body>
+        <header>
+            <h1><a href="/">Go + HTMX 示例</a></h1>
+            <nav><a href="/">首页</a> <a href="/users">用户搜索</a></nav>
+        </header>
+        <main>{{template "page:content" .}}</main>
+    </body>
+</html>
+{{end}}

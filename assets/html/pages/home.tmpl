@@ -1,0 +1,8 @@
+{{define "page:title"}}首页{{end}}
+
+{{define "page:content"}}
+<section>
+    <p>这是一个使用 Go 服务端模板和 HTMX 构建的渐进增强示例。</p>
+    <button hx-get="/gopher" hx-swap="outerHTML">Wanna see a cute gopher?</button>
+</section>
+{{end}}
